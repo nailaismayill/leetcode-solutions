@@ -1,3 +1,4 @@
+
 # LeetCode Solutions
 
 - **Name:** Naila Ismayil
@@ -27,3 +28,4 @@ See [PROGRESS.md](./PROGRESS.md) for the full problem log, completion status and
 ## Summary
 
 **8 LeetCode problems solved** across 4 topic folders. Each problem has a C++ solution and an individual Markdown file containing its explanation and notes.
+
